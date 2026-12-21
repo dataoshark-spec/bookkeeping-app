@@ -1,6 +1,6 @@
 {
-  "name": "記帳 LEDGER 個人版",
-  "short_name": "記帳",
+  "name": "記帳軟體",
+  "short_name": "記帳軟體",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
